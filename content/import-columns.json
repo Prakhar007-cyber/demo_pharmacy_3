@@ -1,0 +1,27 @@
+{
+  "columns": {
+    "brand": ["brand", "brand name", "item name", "product"],
+    "generic": ["generic", "generic name", "composition", "salt"],
+    "manufacturer": ["manufacturer", "mfg", "mfr", "company"],
+    "form": ["form", "dosage form", "type"],
+    "strength": ["strength"],
+    "pack": ["pack", "packing", "pack size"],
+    "ptr": ["ptr", "purchase rate", "purchase price"],
+    "ptc": ["ptc", "sale rate", "selling price"],
+    "mrp": ["mrp"],
+    "availability": ["availability", "stock", "stock status"],
+    "rx": ["rx", "prescription", "schedule"]
+  },
+  "defaults": {},
+  "values": {
+    "availability": {
+      "available": "in-stock",
+      "in stock": "in-stock",
+      "low": "low-stock",
+      "low stock": "low-stock",
+      "nil": "out-of-stock",
+      "out of stock": "out-of-stock"
+    },
+    "rx": { "y": "yes", "h": "yes", "h1": "yes", "true": "yes", "n": "no", "otc": "no", "false": "no" }
+  }
+}
